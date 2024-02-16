@@ -4,11 +4,13 @@
 ***
 ## 1st Homework
 
+
 ### Q1. What are some of the different names used to describe UAVs/UAS?
-Some of the different names used to describe UAVs/UAS include: Unmanned Aerial Vehicle (UAV), Unmanned Aerial System (UAS), Drone and etc.
+Some of the different names used to describe UAVs/UAS are radio controlled vehicle, remotely piloted vehicle, unmanned aerial vehicle and autonomous controlled vehicle.
 
 ### Q2. What are the different types and sizes of UAVs/UAS described in the lecture?
-They’re used for agriculture, military service, building mapping, taking pictures and so on. The size of UAVs/UAS is different with the purpose of it(using with camera for commercial or just for fun, maybe it can be attached some weapons…)
+There are normal drone(VTOL,Vertical Take-off and Landing), Fixed wing and Hybrid(Mix VTOL and Fixed Wing).
+And the size of UAVs/UAS is different with the purpose of it. Using for reconnaissance plane, it should be big. Because it require Radar system, stealth, Engine and complicated system. Otherwise like drones using in lecture, it doesn’t need not that much complex things like military one. Just minimum systems are needed.
 
 ### Q3. What are some of the key topics covered on the FAA drone certification test?
 To obtain the FAA drone certification, individuals must meet the following requirements: be at least 16 years old, meet the criteria set by the FAA, and renew the license every two years and other things(over 120+ concepts).
