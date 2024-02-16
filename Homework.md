@@ -8,7 +8,7 @@
 Some of the different names used to describe UAVs/UAS include: Unmanned Aerial Vehicle (UAV), Unmanned Aerial System (UAS), Drone and etc.
 
 ### Q2. What are the different types and sizes of UAVs/UAS described in the lecture?
-
+They’re used for agriculture, military service, building mapping, taking pictures and so on. The size of UAVs/UAS is different with the purpose of it(using with camera for commercial or just for fun, maybe it can be attached some weapons…)
 
 ### Q3. What are some of the key topics covered on the FAA drone certification test?
 To obtain the FAA drone certification, individuals must meet the following requirements: be at least 16 years old, meet the criteria set by the FAA, and renew the license every two years and other things(over 120+ concepts).
